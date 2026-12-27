@@ -1,0 +1,159 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle refined scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+/* Markdown answer prose typography */
+.documind-prose {
+  font-size: 0.9375rem;
+  line-height: 1.68;
+}
+
+.documind-prose p {
+  margin: 0.55rem 0;
+}
+
+.documind-prose p:first-child {
+  margin-top: 0;
+}
+
+.documind-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.documind-prose h1,
+.documind-prose h2,
+.documind-prose h3 {
+  font-weight: 600;
+  margin: 1rem 0 0.4rem;
+  letter-spacing: -0.015em;
+}
+
+.documind-prose h1 { font-size: 1.15rem; }
+.documind-prose h2 { font-size: 1.05rem; }
+.documind-prose h3 { font-size: 0.975rem; }
+
+.documind-prose ul,
+.documind-prose ol {
+  margin: 0.5rem 0;
+  padding-left: 1.35rem;
+}
+
+.documind-prose ul { list-style-type: disc; }
+.documind-prose ol { list-style-type: decimal; }
+
+.documind-prose li {
+  margin: 0.25rem 0;
+}
+
+.documind-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.85rem 0;
+  font-size: 0.83rem;
+}
+
+.documind-prose th,
+.documind-prose td {
+  border: 1px solid #e2e8f0;
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+}
+
+.dark .documind-prose th,
+.dark .documind-prose td {
+  border-color: #1e293b;
+}
+
+.documind-prose th {
+  background: #f1f5f9;
+  font-weight: 600;
+}
+
+.dark .documind-prose th {
+  background: #1e293b;
+}
+
+.documind-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  background: #f1f5f9;
+}
+
+.dark .documind-prose code {
+  background: #1e293b;
+}
+
+.documind-prose pre {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #f8fafc;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+
+.documind-prose pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.documind-prose blockquote {
+  margin: 0.65rem 0;
+  padding: 0.5rem 0.85rem;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.dark .documind-prose blockquote {
+  background: #1e293b;
+  color: #cbd5e1;
+}

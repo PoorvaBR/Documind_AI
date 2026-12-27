@@ -1,0 +1,6 @@
+{
+  "name": "DocuMind AI",
+  "description": "An advanced document intelligence and RAG workspace for uploading PDFs and markdown files, generating semantic citations, comparing documents, and chatting with streaming Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
